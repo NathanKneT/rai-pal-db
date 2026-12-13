@@ -10354,13 +10354,13 @@
       "author": "praydog + joeyhodge",
       "description": "UEVR with joehhodge's enhancements, with options for DIBR / Mono rendering.",
       "download": {
-        "id": "121126protonwinepatches_pr46",
-        "releaseDate": "2026-12-11T01:52:57Z",
-        "url": "https://github.com/joeyhodge/UEVR/releases/download/121126protonwinepatches_pr46/DIBRMONOuevr.zip"
+        "id": "121326remove_redundancypr47",
+        "releaseDate": "2026-12-12T20:56:44Z",
+        "url": "https://github.com/joeyhodge/UEVR/releases/download/121326remove_redundancypr47/DIBRMONOuevr.zip"
       },
       "engine": "Unreal",
       "gameOs": "Windows",
-      "hash": "624e1f236c393ac874209b330ebffc3dcb522542dcb771e0b1eef463faf7aef3",
+      "hash": "8818e9d369f1caadc9f2561b4fcba0ac7a05730860df2b5ae64f277ec3ad65a5",
       "id": "uevr-joeyhodge-dibr",
       "install": {
         "extract": [
@@ -10416,13 +10416,13 @@
       "author": "praydog + joeyhodge",
       "description": "UEVR with joehhodge's enhancements.",
       "download": {
-        "id": "121126protonwinepatches_pr46",
-        "releaseDate": "2026-12-11T01:50:35Z",
-        "url": "https://github.com/joeyhodge/UEVR/releases/download/121126protonwinepatches_pr46/uevr.zip"
+        "id": "121326remove_redundancypr47",
+        "releaseDate": "2026-12-12T20:53:47Z",
+        "url": "https://github.com/joeyhodge/UEVR/releases/download/121326remove_redundancypr47/uevr.zip"
       },
       "engine": "Unreal",
       "gameOs": "Windows",
-      "hash": "fd1c1ed255a5c98e0bbb6dc954afe28c54ea138a543103b80b3ae13517984531",
+      "hash": "9a9c4506b3b77ce5b3d23de09f45f09103921b2c80528d73967079459e158219",
       "id": "uevr-joeyhodge",
       "install": {
         "extract": [
