@@ -7479,9 +7479,9 @@
       "author": "JohnCorby",
       "description": "VR Mod for Lorn's Lure, with motion controls.",
       "download": {
-        "id": "1.0.0",
-        "releaseDate": "2026-11-27T04:09:46Z",
-        "url": "https://github.com/JohnCorby/lorns-lure-vr/releases/download/1.0.0/mod.zip"
+        "id": "1.1.0",
+        "releaseDate": "2026-12-13T23:45:54Z",
+        "url": "https://github.com/JohnCorby/lorns-lure-vr/releases/download/1.1.0/mod.zip"
       },
       "engine": "Unity",
       "gameIds": {
@@ -7496,7 +7496,7 @@
           "1514800"
         ]
       },
-      "hash": "75befe765f745e12f6dea3ef2c7b72257dc212823a48fbec087290f6f6a7f570",
+      "hash": "2a41c79984ac18a55d154e8e427391bfe21a14f098f37172f6553ed718b42e6e",
       "id": "lorns-lure-vr",
       "install": {
         "extract": [
