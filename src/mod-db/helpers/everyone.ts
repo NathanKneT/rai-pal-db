@@ -33,12 +33,18 @@ export function everyoneModBase(nativeFolder: string) {
 		type: "File",
 	};
 
+	const nativeLog: ModPath = {
+		path: `${nativeFolder}/logs/everyone-native.log`,
+		type: "File",
+	};
+
 	return {
 		base,
 		paths: {
 			config,
 			sceneDumps,
 			sharedSettings,
+			nativeLog,
 		},
 	};
 }

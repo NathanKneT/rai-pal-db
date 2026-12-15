@@ -29,6 +29,7 @@ export default defineMod("everyone-godot-3", async () => {
 			{ path: modFolder, type: "Folder" },
 			everyoneBase.paths.config,
 			everyoneBase.paths.sceneDumps,
+			everyoneBase.paths.nativeLog,
 			everyoneBase.paths.sharedSettings,
 		],
 	};

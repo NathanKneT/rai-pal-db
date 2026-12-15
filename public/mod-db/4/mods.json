@@ -5640,7 +5640,7 @@
           "major": 3
         }
       },
-      "hash": "ba313c86b4602d1f55738054fedc21ce8fac187784005a0942d20c9b5f0ca31c",
+      "hash": "e5c7e1d11dfd3cc117913ca8f1c63eab186c3c5ff6d1557a7e486afac48dd075",
       "id": "everyone-godot-3",
       "install": {
         "extract": [
@@ -5663,6 +5663,10 @@
         {
           "path": "{{GameInstalledModsPath}}/godot-loader-3/mods/everyone/native/scene-dumps",
           "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/godot-loader-3/mods/everyone/native/logs/everyone-native.log",
+          "type": "File"
         },
         {
           "path": "{{SharedModsPath}}/everyone/global-settings.json",
@@ -5695,7 +5699,7 @@
           "major": 4
         }
       },
-      "hash": "ca30facb2ae1fe122bd7983f3db99356660600536feb1b4c1f7f304bd6a85c48",
+      "hash": "6ca9e8a67dfa78e0b6a7311f48da851ea5927db396cbd3f4d0c19af08cafe79c",
       "id": "everyone-godot-4",
       "install": {
         "extract": [
@@ -5718,6 +5722,10 @@
         {
           "path": "{{GameInstalledModsPath}}/godot-loader-4/mods/everyone/native/scene-dumps",
           "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/godot-loader-4/mods/everyone/native/logs/everyone-native.log",
+          "type": "File"
         },
         {
           "path": "{{SharedModsPath}}/everyone/global-settings.json",
@@ -5745,7 +5753,7 @@
         "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v4.0.1/everyone-unity-il2cpp.zip"
       },
       "engine": "Unity",
-      "hash": "e4bdbdc56492ad7b89b685f53b564bea89cbe0f4edd5da6466eda07bc74981f3",
+      "hash": "d45452466cb97a20eab5f589fee5d7c4bada8738df3aea844782d8456fd1c159",
       "id": "everyone-il2cpp",
       "install": {
         "extract": [
@@ -5768,6 +5776,10 @@
         {
           "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/plugins/everyone-il2cpp/EveryoneClient.BepInEx.Unity.IL2CPP.CoreCLR/native/scene-dumps",
           "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/plugins/everyone-il2cpp/EveryoneClient.BepInEx.Unity.IL2CPP.CoreCLR/native/logs/everyone-native.log",
+          "type": "File"
         },
         {
           "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/LogOutput.log",
@@ -5800,7 +5812,7 @@
         "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v4.0.1/everyone-unity-mono.zip"
       },
       "engine": "Unity",
-      "hash": "01ae022305220b41c7285e5c8b2689b30a566d482ee86d3466978cd5d2631e1a",
+      "hash": "f297b4eeb23810adcbbfaa6d8d6b5c2b8e48503f16acbb5db11e5b1aa3349890",
       "id": "everyone-mono",
       "install": {
         "extract": [
@@ -5823,6 +5835,10 @@
         {
           "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/plugins/everyone-mono/EveryoneClient.BepInEx5.Mono/native/scene-dumps",
           "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/plugins/everyone-mono/EveryoneClient.BepInEx5.Mono/native/logs/everyone-native.log",
+          "type": "File"
         },
         {
           "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/LogOutput.log",
@@ -5855,7 +5871,7 @@
         "url": "https://github.com/everyone-is-here/everyone-client/releases/download/v4.0.1/everyone-unreal.zip"
       },
       "engine": "Unreal",
-      "hash": "62ba85819dc786340c9ddb1eb2de7e5c4ec619bf27810db9cf8528400bd414d6",
+      "hash": "f4afd4315680305d9b6f4c973e77cd4db33d4291831d676743d3b6e6af90a97c",
       "id": "everyone-ue",
       "install": {
         "extract": [
@@ -5884,6 +5900,10 @@
         {
           "path": "{{GameInstalledModsPath}}/ue4ss/Mods/everyone-ue/scripts/native/scene-dumps",
           "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/ue4ss/Mods/everyone-ue/scripts/native/logs/everyone-native.log",
+          "type": "File"
         },
         {
           "path": "{{SharedModsPath}}/everyone/global-settings.json",

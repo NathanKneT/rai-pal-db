@@ -27,6 +27,7 @@ export default defineMod("everyone-ue", async () => {
 			{ path: modFolder, type: "Folder" },
 			everyoneBase.paths.config,
 			everyoneBase.paths.sceneDumps,
+			everyoneBase.paths.nativeLog,
 			everyoneBase.paths.sharedSettings,
 		],
 	};

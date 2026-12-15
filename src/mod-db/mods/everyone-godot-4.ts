@@ -28,6 +28,7 @@ export default defineMod("everyone-godot-4", async () => {
 			{ path: modFolder, type: "Folder" },
 			everyoneBase.paths.config,
 			everyoneBase.paths.sceneDumps,
+			everyoneBase.paths.nativeLog,
 			everyoneBase.paths.sharedSettings,
 		],
 	};

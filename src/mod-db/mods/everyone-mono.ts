@@ -27,6 +27,7 @@ export default defineMod("everyone-mono", async () => {
 			bepinexBase.paths.plugin(),
 			everyoneBase.paths.config,
 			everyoneBase.paths.sceneDumps,
+			everyoneBase.paths.nativeLog,
 			bepinexBase.paths.logOutput(),
 			everyoneBase.paths.sharedSettings,
 		],
