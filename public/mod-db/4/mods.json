@@ -508,9 +508,9 @@
       "author": "BepInEx",
       "description": "Mod loader for Unity mods.",
       "download": {
-        "id": "6.0.0-be.793",
-        "releaseDate": "2026-11-05T18:52:04.282Z",
-        "url": "https://builds.bepinex.dev/projects/bepinex_be/793/BepInEx-Unity.IL2CPP-linux-x64-6.0.0-be.793%2Bdbc82f0.zip"
+        "id": "6.0.0-be.794",
+        "releaseDate": "2026-12-18T01:17:00.462Z",
+        "url": "https://builds.bepinex.dev/projects/bepinex_be/794/BepInEx-Unity.IL2CPP-linux-x64-6.0.0-be.794%2B54792c7.zip"
       },
       "engine": "Unity",
       "gameEnvironment": {
@@ -523,7 +523,7 @@
         "LD_PRELOAD": "libdoorstop.so:${LD_PRELOAD}"
       },
       "gameOs": "Linux",
-      "hash": "b2ddbf22101d8a249b6f6047a69382240326ad9178a0ecbf08c67d16982859a7",
+      "hash": "bed203edfb82537e60781b1553fd1cb436b68bf2bc78bb8e1076a12f1b1d69c8",
       "id": "bepinex-il2cpp-linux-x64",
       "install": {
         "extract": [
@@ -576,13 +576,13 @@
       "author": "BepInEx",
       "description": "Mod loader for Unity mods.",
       "download": {
-        "id": "6.0.0-be.793",
-        "releaseDate": "2026-11-05T18:52:04.282Z",
-        "url": "https://builds.bepinex.dev/projects/bepinex_be/793/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.793%2Bdbc82f0.zip"
+        "id": "6.0.0-be.794",
+        "releaseDate": "2026-12-18T01:17:00.462Z",
+        "url": "https://builds.bepinex.dev/projects/bepinex_be/794/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.794%2B54792c7.zip"
       },
       "engine": "Unity",
       "gameOs": "Windows",
-      "hash": "9465bf1f92de26230c1fe6d84531d349c07d8dddb587912f8b67438862746503",
+      "hash": "ac12cedf3079af54d8c11f8b2be47222cbf9a6622852a66639bc33a784ebeeca",
       "id": "bepinex-il2cpp-x64",
       "install": {
         "extract": [
@@ -648,13 +648,13 @@
       "author": "BepInEx",
       "description": "Mod loader for Unity mods.",
       "download": {
-        "id": "6.0.0-be.793",
-        "releaseDate": "2026-11-05T18:52:04.282Z",
-        "url": "https://builds.bepinex.dev/projects/bepinex_be/793/BepInEx-Unity.IL2CPP-win-x86-6.0.0-be.793%2Bdbc82f0.zip"
+        "id": "6.0.0-be.794",
+        "releaseDate": "2026-12-18T01:17:00.462Z",
+        "url": "https://builds.bepinex.dev/projects/bepinex_be/794/BepInEx-Unity.IL2CPP-win-x86-6.0.0-be.794%2B54792c7.zip"
       },
       "engine": "Unity",
       "gameOs": "Windows",
-      "hash": "efc2fed8ad2aab87181dd20ebc43c4c6686399c7321a83193a087f2e42f47ade",
+      "hash": "fe057adb3f6807c72db3febd3ffdc06d5cc411f97d0c6ce644176a3ef441bece",
       "id": "bepinex-il2cpp-x86",
       "install": {
         "extract": [
@@ -10374,13 +10374,13 @@
       "author": "praydog + joeyhodge",
       "description": "UEVR with joehhodge's enhancements, with options for DIBR / Mono rendering.",
       "download": {
-        "id": "121526fiveninerelease",
-        "releaseDate": "2026-12-14T04:36:28Z",
-        "url": "https://github.com/joeyhodge/UEVR/releases/download/121526fiveninerelease/DIBRMONOuevr.zip"
+        "id": "121826openvrparityp1",
+        "releaseDate": "2026-12-18T01:01:56Z",
+        "url": "https://github.com/joeyhodge/UEVR/releases/download/121826openvrparityp1/MONODIBRuevr.zip"
       },
       "engine": "Unreal",
       "gameOs": "Windows",
-      "hash": "4fefdbbdad8b68585f71b2a7aecc2e17706630f5d8b80fdf4940da3e47d30609",
+      "hash": "ff33a865de2aa5fc3314ca9dd2273aa584a11805a32dc692f1b271d51d607db8",
       "id": "uevr-joeyhodge-dibr",
       "install": {
         "extract": [
@@ -10436,13 +10436,13 @@
       "author": "praydog + joeyhodge",
       "description": "UEVR with joehhodge's enhancements.",
       "download": {
-        "id": "121526fiveninerelease",
-        "releaseDate": "2026-12-14T04:34:13Z",
-        "url": "https://github.com/joeyhodge/UEVR/releases/download/121526fiveninerelease/uevr.zip"
+        "id": "121826openvrparityp1",
+        "releaseDate": "2026-12-18T01:00:04Z",
+        "url": "https://github.com/joeyhodge/UEVR/releases/download/121826openvrparityp1/uevr.zip"
       },
       "engine": "Unreal",
       "gameOs": "Windows",
-      "hash": "0c37619b6bd76e5856e76e36b560c5fead7af8cdd4c79a8cfd38d2367ce88883",
+      "hash": "1db7e9270e268e8cb7fe893cf5b1a8024b70b40bf697c531ec0fb48abe139a1f",
       "id": "uevr-joeyhodge",
       "install": {
         "extract": [
