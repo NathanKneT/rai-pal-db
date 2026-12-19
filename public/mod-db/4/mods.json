@@ -7500,7 +7500,7 @@
       "description": "VR Mod for Lorn's Lure, with motion controls.",
       "download": {
         "id": "1.1.0",
-        "releaseDate": "2026-12-13T23:45:54Z",
+        "releaseDate": "2026-12-19T02:31:00Z",
         "url": "https://github.com/JohnCorby/lorns-lure-vr/releases/download/1.1.0/mod.zip"
       },
       "engine": "Unity",
@@ -7516,7 +7516,7 @@
           "1514800"
         ]
       },
-      "hash": "2a41c79984ac18a55d154e8e427391bfe21a14f098f37172f6553ed718b42e6e",
+      "hash": "37579407bd8c73332852d70f501656a189b807e4e7d30badb7d19bd05efedda1",
       "id": "lorns-lure-vr",
       "install": {
         "extract": [
@@ -10374,13 +10374,13 @@
       "author": "praydog + joeyhodge",
       "description": "UEVR with joehhodge's enhancements, with options for DIBR / Mono rendering.",
       "download": {
-        "id": "121826openvrparityp1",
-        "releaseDate": "2026-12-18T01:01:56Z",
-        "url": "https://github.com/joeyhodge/UEVR/releases/download/121826openvrparityp1/MONODIBRuevr.zip"
+        "id": "122026openvrparityp2",
+        "releaseDate": "2026-12-19T02:52:49Z",
+        "url": "https://github.com/joeyhodge/UEVR/releases/download/122026openvrparityp2/MONODIBRuevr.zip"
       },
       "engine": "Unreal",
       "gameOs": "Windows",
-      "hash": "ff33a865de2aa5fc3314ca9dd2273aa584a11805a32dc692f1b271d51d607db8",
+      "hash": "b36341b92348a103bb9400a818aca8c70fbb6155f01a8f1bf9a0874cad5fbc4e",
       "id": "uevr-joeyhodge-dibr",
       "install": {
         "extract": [
@@ -10436,13 +10436,13 @@
       "author": "praydog + joeyhodge",
       "description": "UEVR with joehhodge's enhancements.",
       "download": {
-        "id": "121826openvrparityp1",
-        "releaseDate": "2026-12-18T01:00:04Z",
-        "url": "https://github.com/joeyhodge/UEVR/releases/download/121826openvrparityp1/uevr.zip"
+        "id": "122026openvrparityp2",
+        "releaseDate": "2026-12-19T02:50:43Z",
+        "url": "https://github.com/joeyhodge/UEVR/releases/download/122026openvrparityp2/uevr.zip"
       },
       "engine": "Unreal",
       "gameOs": "Windows",
-      "hash": "1db7e9270e268e8cb7fe893cf5b1a8024b70b40bf697c531ec0fb48abe139a1f",
+      "hash": "fd294ea6b71d289702804fdc856659b40823afdd51c41a37e0c0da1d1c49b832",
       "id": "uevr-joeyhodge",
       "install": {
         "extract": [
