@@ -10728,8 +10728,15 @@
       "website": "https://github.com/Squaresweets/VRTRAKILL_FRAUD"
     },
     {
+      "architecture": "X64",
       "author": "NathanKneT",
       "description": "ULTRAKILL VR mod with full motion controls. Works on the current Steam version, no downgrade.",
+      "download": {
+        "id": "v2.0.5",
+        "releaseDate": "2026-12-15T08:15:46Z",
+        "url": "https://github.com/NathanKneT/VRTRAKILL/releases/download/v2.0.5/VRTRAKILL-2.0.5-modonly.zip"
+      },
+      "engine": "Unity",
       "gameIds": {
         "Gog": [
           "1476171749",
@@ -10740,12 +10747,93 @@
           "1230260"
         ]
       },
-      "hash": "abe19eb2463416437a4c07171c3080a98d0206e9567d72129efd6c447ec221a1",
+      "hash": "00c0c4f8cf601bc683508926dca2b1a16440bb7df1a0ae399245f90c70c4bea3",
       "id": "ultrakill-vrtrakill",
+      "install": {
+        "extract": [
+          {
+            "destination": "{{GameInstalledModsPath}}/bepinex/BepInEx/plugins/VRTRAKILL",
+            "source": "BepInEx/plugins"
+          },
+          {
+            "destination": "{{GameInstalledModsPath}}/bepinex/BepInEx/patchers/VRTRAKILL",
+            "source": "BepInEx/patchers"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/ULTRAKILL_Data/Managed/SteamVR.dll",
+            "source": "ULTRAKILL_Data/Managed/SteamVR.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/ULTRAKILL_Data/Managed/SteamVR_Actions.dll",
+            "source": "ULTRAKILL_Data/Managed/SteamVR_Actions.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/ULTRAKILL_Data/Managed/Unity.XR.CoreUtils.dll",
+            "source": "ULTRAKILL_Data/Managed/Unity.XR.CoreUtils.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/ULTRAKILL_Data/Managed/Unity.XR.Management.dll",
+            "source": "ULTRAKILL_Data/Managed/Unity.XR.Management.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/ULTRAKILL_Data/Managed/Unity.XR.OpenVR.dll",
+            "source": "ULTRAKILL_Data/Managed/Unity.XR.OpenVR.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/ULTRAKILL_Data/Managed/UnityEngine.SpatialTracking.dll",
+            "source": "ULTRAKILL_Data/Managed/UnityEngine.SpatialTracking.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/ULTRAKILL_Data/Managed/UnityEngine.XR.LegacyInputHelpers.dll",
+            "source": "ULTRAKILL_Data/Managed/UnityEngine.XR.LegacyInputHelpers.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/ULTRAKILL_Data/Managed/Valve.Newtonsoft.Json.dll",
+            "source": "ULTRAKILL_Data/Managed/Valve.Newtonsoft.Json.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/ULTRAKILL_Data/Plugins/x86_64/XRSDKOpenVR.dll",
+            "source": "ULTRAKILL_Data/Plugins/x86_64/XRSDKOpenVR.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/ULTRAKILL_Data/Plugins/x86_64/openvr_api.dll",
+            "source": "ULTRAKILL_Data/Plugins/x86_64/openvr_api.dll"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/ULTRAKILL_Data/StreamingAssets/SteamVR",
+            "source": "ULTRAKILL_Data/StreamingAssets/SteamVR"
+          },
+          {
+            "destination": "{{GameExecutableFolderPath}}/ULTRAKILL_Data/UnitySubsystems/XRSDKOpenVR",
+            "source": "ULTRAKILL_Data/UnitySubsystems/XRSDKOpenVR"
+          }
+        ],
+        "installKind": "PerGame"
+      },
+      "paths": [
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/plugins/VRTRAKILL",
+          "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/patchers/VRTRAKILL",
+          "type": "Folder"
+        },
+        {
+          "path": "{{GameInstalledModsPath}}/bepinex/BepInEx/LogOutput.log",
+          "type": "File"
+        }
+      ],
+      "requiredDependencies": [
+        {
+          "tag": "bepinex"
+        }
+      ],
       "tags": [
         "game-specific-vr"
       ],
       "title": "VRTRAKILL",
+      "unityBackend": "Mono",
       "website": "https://github.com/NathanKneT/VRTRAKILL"
     },
     {
