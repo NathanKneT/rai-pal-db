@@ -1466,6 +1466,32 @@
       "website": "https://github.com/Astienth/Cloudpunk-VR/releases"
     },
     {
+      "author": "NathanKneT",
+      "description": "Cloudpunk VR mod with full motion controls. Early version, base game only.",
+      "gameIds": {
+        "Gog": [
+          "2048907635",
+          "1278776338",
+          "1875880403",
+          "1897092010",
+          "1940486602"
+        ],
+        "Steam": [
+          "746850",
+          "1291400",
+          "1536370",
+          "1643930"
+        ]
+      },
+      "hash": "9f6ef93a558122ff595ae2d440f4e49971c3aec4a31fc07b8f6fdba64e419665",
+      "id": "cloudpunk-vrevival",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "Cloudpunk VRevival",
+      "website": "https://github.com/NathanKneT/CloudpunkVRevival"
+    },
+    {
       "author": "sinai",
       "description": "Press F5 to show an in-game menu for changing mod settings. Use this with UUVR. Not compatible with UnityExplorer.",
       "download": {
@@ -10700,6 +10726,27 @@
       ],
       "title": "ULTRAKILL VR",
       "website": "https://github.com/Squaresweets/VRTRAKILL_FRAUD"
+    },
+    {
+      "author": "NathanKneT",
+      "description": "ULTRAKILL VR mod with full motion controls. Works on the current Steam version, no downgrade.",
+      "gameIds": {
+        "Gog": [
+          "1476171749",
+          "1096258712"
+        ],
+        "Steam": [
+          "1229490",
+          "1230260"
+        ]
+      },
+      "hash": "abe19eb2463416437a4c07171c3080a98d0206e9567d72129efd6c447ec221a1",
+      "id": "ultrakill-vrtrakill",
+      "tags": [
+        "game-specific-vr"
+      ],
+      "title": "VRTRAKILL",
+      "website": "https://github.com/NathanKneT/VRTRAKILL"
     },
     {
       "author": "Luke Ross",
